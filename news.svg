@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <rect width="1024" height="1024" fill="#fdfbf3"/>
+  <!-- Masthead -->
+  <text x="512" y="72" text-anchor="middle" font-family="Noto Serif" font-size="56" font-weight="700" fill="#141414" letter-spacing="2">THE WORLD IN ONE DAY</text>
+  <text x="512" y="110" text-anchor="middle" font-family="Noto Sans" font-size="21" font-weight="700" fill="#b3261e" letter-spacing="4">SUNDAY, 6 DECEMBER 2026</text>
+  <text x="512" y="136" text-anchor="middle" font-family="Noto Serif" font-size="17" font-style="italic" fill="#444444">The day&#8217;s most consequential stories, from six continents</text>
+  <line x1="30" y1="152" x2="994" y2="152" stroke="#141414" stroke-width="3"/>
+
+  <!-- Hero: Fort Hood execution -->
+  <svg x="30" y="168" width="430" height="218" viewBox="0 0 430 218">
+    <rect width="430" height="218" fill="#101828"/>
+    <g stroke="#2a3a52" stroke-width="2">
+      <line x1="86" y1="0" x2="86" y2="218"/><line x1="172" y1="0" x2="172" y2="218"/><line x1="258" y1="0" x2="258" y2="218"/><line x1="344" y1="0" x2="344" y2="218"/>
+    </g>
+    <polygon points="215,28 232,78 285,78 242,110 258,162 215,130 172,162 188,110 145,78 198,78" fill="#f4c542"/>
+    <rect x="0" y="184" width="430" height="10" fill="#b3261e"/>
+    <rect x="0" y="196" width="430" height="10" fill="#fdfbf3"/>
+    <rect x="0" y="208" width="430" height="10" fill="#b3261e"/>
+    <text x="16" y="34" font-family="Noto Sans" font-size="14" font-weight="700" fill="#fdfbf3" letter-spacing="2">FORT HOOD &#183; TEXAS</text>
+    <text x="215" y="176" text-anchor="middle" font-family="Noto Sans" font-size="13" font-weight="700" fill="#f4c542" letter-spacing="2">FIRST U.S. MILITARY EXECUTION SINCE 1961</text>
+  </svg>
+  <text x="478" y="192" font-family="Noto Sans" font-size="15" font-weight="700" fill="#b3261e" letter-spacing="3">UNITED STATES &#183; JUSTICE</text>
+  <text x="478" y="238" font-family="Noto Serif" font-size="40" font-weight="700" fill="#141414">Fort Hood gunman</text>
+  <text x="478" y="282" font-family="Noto Serif" font-size="40" font-weight="700" fill="#141414">executed by firing squad</text>
+  <text x="478" y="316" font-family="Noto Serif" font-size="19" fill="#222222">Former Army major Nidal Hasan is</text>
+  <text x="478" y="341" font-family="Noto Serif" font-size="19" fill="#222222">executed by firing squad at Fort</text>
+  <text x="478" y="366" font-family="Noto Serif" font-size="19" fill="#222222">Hood, Texas &#8212; the first U.S. military</text>
+  <text x="478" y="391" font-family="Noto Serif" font-size="19" fill="#222222">execution since 1961, the Army says.</text>
+  <line x1="30" y1="404" x2="994" y2="404" stroke="#999999" stroke-width="1"/>
+
+  <!-- Row 1 -->
+  <!-- China tunnel -->
+  <text x="30" y="434" font-family="Noto Sans" font-size="14" font-weight="700" fill="#b3261e" letter-spacing="2">CHINA &#183; DISASTER</text>
+  <svg x="30" y="448" width="118" height="92" viewBox="0 0 118 92"><rect width="118" height="92" fill="#2b2b2b"/><path d="M18 92 V52 Q59 18 100 52 V92 Z" fill="#1a1a1a" stroke="#555555" stroke-width="2"/><g fill="#e8862e"><polygon points="59,34 66,52 78,46 68,60 76,72 59,64 42,72 50,60 40,46 52,52"/></g><g fill="#f4c542"><polygon points="59,50 63,60 71,57 65,66 59,62 53,66 47,57 55,60"/></g><g fill="#8a8a8a"><circle cx="30" cy="18" r="7"/><circle cx="48" cy="12" r="9"/><circle cx="70" cy="16" r="7"/><circle cx="90" cy="20" r="6"/></g></svg>
+  <text x="160" y="478" font-family="Noto Serif" font-size="22" font-weight="700" fill="#141414">Tunnel blaze kills</text>
+  <text x="160" y="504" font-family="Noto Serif" font-size="22" font-weight="700" fill="#141414">26 in China</text>
+  <text x="160" y="530" font-family="Noto Serif" font-size="15" fill="#222222">A truck fire fills an expressway</text>
+  <text x="160" y="551" font-family="Noto Serif" font-size="15" fill="#222222">tunnel in Fujian with smoke,</text>
+  <text x="160" y="572" font-family="Noto Serif" font-size="15" fill="#222222">killing 26 people, state media</text>
+  <text x="160" y="593" font-family="Noto Serif" font-size="15" fill="#222222">reports, as rescue teams search.</text>
+  <!-- Pakistan mine -->
+  <text x="522" y="434" font-family="Noto Sans" font-size="14" font-weight="700" fill="#b3261e" letter-spacing="2">PAKISTAN &#183; SECURITY</text>
+  <svg x="522" y="448" width="118" height="92" viewBox="0 0 118 92"><rect width="118" height="92" fill="#e8e2d8"/><polygon points="8,92 44,26 62,54 78,20 110,92" fill="#8a6d3b"/><polygon points="44,26 62,54 52,92 26,92" fill="#6b532e"/><rect x="48" y="66" width="22" height="26" fill="#1a1a1a"/><g fill="#f4c542"><circle cx="30" cy="80" r="4"/><circle cx="88" cy="78" r="4"/><circle cx="98" cy="86" r="3"/><circle cx="20" cy="86" r="3"/></g><path d="M0 92 h118" stroke="#5b5b5b" stroke-width="2"/></svg>
+  <text x="652" y="478" font-family="Noto Serif" font-size="22" font-weight="700" fill="#141414">Eight killed in</text>
+  <text x="652" y="504" font-family="Noto Serif" font-size="22" font-weight="700" fill="#141414">attack on mine</text>
+  <text x="652" y="530" font-family="Noto Serif" font-size="15" fill="#222222">Militants attack a gold-mining</text>
+  <text x="652" y="551" font-family="Noto Serif" font-size="15" fill="#222222">camp in Balochistan, killing eight</text>
+  <text x="652" y="572" font-family="Noto Serif" font-size="15" fill="#222222">including three foreigners, and</text>
+  <text x="652" y="593" font-family="Noto Serif" font-size="15" fill="#222222">seizing hostages, officials say.</text>
+  <line x1="30" y1="608" x2="994" y2="608" stroke="#bbbbbb" stroke-width="1"/>
+  <line x1="507" y1="418" x2="507" y2="608" stroke="#bbbbbb" stroke-width="1"/>
+
+  <!-- Row 2 -->
+  <!-- F-16 Hormuz -->
+  <text x="30" y="638" font-family="Noto Sans" font-size="14" font-weight="700" fill="#b3261e" letter-spacing="2">UNITED STATES &#183; DEFENCE</text>
+  <svg x="30" y="652" width="118" height="92" viewBox="0 0 118 92"><rect width="118" height="92" fill="#dcebf5"/><g fill="#ffffff"><ellipse cx="40" cy="22" rx="20" ry="10"/><ellipse cx="70" cy="16" rx="24" ry="11"/><ellipse cx="96" cy="24" rx="18" ry="9"/></g><polygon points="20,58 74,44 96,52 74,56 30,66" fill="#5b7a99"/><polygon points="74,44 84,34 88,46" fill="#5b7a99"/><rect x="0" y="70" width="118" height="22" fill="#3d7ea6"/><path d="M0 78 Q15 72 30 78 T60 78 T90 78 T118 78" stroke="#dcebf5" stroke-width="2" fill="none"/><rect x="84" y="60" width="18" height="8" rx="2" fill="#e8862e"/></svg>
+  <text x="160" y="682" font-family="Noto Serif" font-size="22" font-weight="700" fill="#141414">F-16 downed near</text>
+  <text x="160" y="708" font-family="Noto Serif" font-size="22" font-weight="700" fill="#141414">Hormuz; pilot saved</text>
+  <text x="160" y="734" font-family="Noto Serif" font-size="15" fill="#222222">A U.S. Air Force F-16 goes down</text>
+  <text x="160" y="755" font-family="Noto Serif" font-size="15" fill="#222222">near the Strait of Hormuz; the</text>
+  <text x="160" y="776" font-family="Noto Serif" font-size="15" fill="#222222">pilot is rescued by an unmanned</text>
+  <text x="160" y="797" font-family="Noto Serif" font-size="15" fill="#222222">boat, U.S. officials say.</text>
+  <!-- MI6 -->
+  <text x="522" y="638" font-family="Noto Sans" font-size="14" font-weight="700" fill="#b3261e" letter-spacing="2">BRITAIN &#183; INTELLIGENCE</text>
+  <svg x="522" y="652" width="118" height="92" viewBox="0 0 118 92"><rect width="118" height="92" fill="#1f3864"/><g stroke="#fdfbf3" stroke-width="10"><line x1="59" y1="0" x2="59" y2="92"/><line x1="0" y1="46" x2="118" y2="46"/></g><g stroke="#b3261e" stroke-width="4"><line x1="59" y1="0" x2="59" y2="92"/><line x1="0" y1="46" x2="118" y2="46"/></g></svg>
+  <text x="652" y="682" font-family="Noto Serif" font-size="22" font-weight="700" fill="#141414">MI6: 600,000</text>
+  <text x="652" y="708" font-family="Noto Serif" font-size="22" font-weight="700" fill="#141414">Russians killed</text>
+  <text x="652" y="734" font-family="Noto Serif" font-size="15" fill="#222222">Britain&#8217;s spy chief says more</text>
+  <text x="652" y="755" font-family="Noto Serif" font-size="15" fill="#222222">than 600,000 Russian troops have</text>
+  <text x="652" y="776" font-family="Noto Serif" font-size="15" fill="#222222">been killed in Ukraine, and</text>
+  <text x="652" y="797" font-family="Noto Serif" font-size="15" fill="#222222">accuses Moscow of sabotage.</text>
+  <line x1="30" y1="812" x2="994" y2="812" stroke="#bbbbbb" stroke-width="1"/>
+  <line x1="507" y1="622" x2="507" y2="812" stroke="#bbbbbb" stroke-width="1"/>
+
+  <!-- Row 3 -->
+  <!-- Waltz -->
+  <text x="30" y="842" font-family="Noto Sans" font-size="14" font-weight="700" fill="#b3261e" letter-spacing="2">UNITED STATES &#183; POLITICS</text>
+  <svg x="30" y="856" width="118" height="92" viewBox="0 0 118 92"><rect width="118" height="92" fill="#e8e2d8"/><polygon points="59,10 104,34 14,34" fill="#5b5b5b"/><rect x="14" y="34" width="90" height="6" fill="#3c3c3c"/><g fill="#5b5b5b"><rect x="20" y="40" width="10" height="34"/><rect x="40" y="40" width="10" height="34"/><rect x="68" y="40" width="10" height="34"/><rect x="88" y="40" width="10" height="34"/></g><rect x="14" y="74" width="90" height="6" fill="#3c3c3c"/><rect x="8" y="80" width="102" height="6" fill="#3c3c3c"/><g stroke="#3c3c3c" stroke-width="3"><line x1="46" y1="34" x2="38" y2="16"/><line x1="72" y1="34" x2="80" y2="16"/></g><circle cx="38" cy="14" r="5" fill="#b3261e"/><circle cx="80" cy="14" r="5" fill="#b3261e"/></svg>
+  <text x="160" y="886" font-family="Noto Serif" font-size="22" font-weight="700" fill="#141414">Trump picks Waltz</text>
+  <text x="160" y="912" font-family="Noto Serif" font-size="22" font-weight="700" fill="#141414">as spokesman</text>
+  <text x="160" y="938" font-family="Noto Serif" font-size="15" fill="#222222">Donald Trump names Mike Waltz,</text>
+  <text x="160" y="959" font-family="Noto Serif" font-size="15" fill="#222222">the former national security</text>
+  <text x="160" y="980" font-family="Noto Serif" font-size="15" fill="#222222">adviser, as his next press secretary.</text>
+  <!-- Houthis -->
+  <text x="522" y="842" font-family="Noto Sans" font-size="14" font-weight="700" fill="#b3261e" letter-spacing="2">YEMEN &#183; MIDDLE EAST</text>
+  <svg x="522" y="856" width="118" height="92" viewBox="0 0 118 92"><rect width="118" height="92" fill="#101828"/><g fill="#fdfbf3"><circle cx="22" cy="16" r="2"/><circle cx="48" cy="10" r="2"/><circle cx="82" cy="18" r="2"/><circle cx="102" cy="10" r="2"/><circle cx="64" cy="26" r="2"/></g><path d="M14 88 Q40 30 78 22" stroke="#e8862e" stroke-width="3" fill="none"/><polygon points="78,22 68,26 74,34" fill="#f4c542"/><g fill="#2a3a52"><rect x="8" y="66" width="14" height="26"/><rect x="26" y="54" width="12" height="38"/><rect x="42" y="70" width="16" height="22"/><rect x="62" y="60" width="12" height="32"/><rect x="78" y="70" width="18" height="22"/><rect x="100" y="58" width="10" height="34"/></g></svg>
+  <text x="652" y="886" font-family="Noto Serif" font-size="22" font-weight="700" fill="#141414">Houthis threaten</text>
+  <text x="652" y="912" font-family="Noto Serif" font-size="22" font-weight="700" fill="#141414">Riyadh; coalition hits</text>
+  <text x="652" y="938" font-family="Noto Serif" font-size="15" fill="#222222">The Saudi-led coalition strikes</text>
+  <text x="652" y="959" font-family="Noto Serif" font-size="15" fill="#222222">Houthi targets after the group</text>
+  <text x="652" y="980" font-family="Noto Serif" font-size="15" fill="#222222">threatens the Saudi capital.</text>
+
+  <!-- Footer -->
+  <line x1="30" y1="996" x2="994" y2="996" stroke="#141414" stroke-width="3"/>
+  <text x="30" y="1014" font-family="Noto Sans" font-size="13" fill="#222222"><tspan font-weight="700" fill="#b3261e">ALSO: </tspan> Hezbollah launches political movement &#183; Trump: Putin unlikely at G20 &#183; St Louis warehouse blaze &#183; Nvidia delays 10-Q &#8212; Sources: BBC, Al Jazeera, Reuters</text>
+</svg>
